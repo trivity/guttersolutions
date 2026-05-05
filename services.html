@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Services – Gutter Clear Solutions</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{'dteal':'#1a4142','theading':'#1b4445','glight':'#74cf4f','gdark':'#288432','tteal':'#325758'},fontFamily:{ubuntu:['Ubuntu','sans-serif'],exo:['"Exo 2"','sans-serif'],poppins:['Poppins','sans-serif']}}}};</script>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&family=Exo+2:wght@400;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+  body { font-family: 'Poppins', sans-serif; }
+  .btn-primary { background:#74cf4f; color:#1a4142; box-shadow:2px 2px 6px rgba(0,0,0,.25), inset 1px 1px 1px rgba(255,255,255,.7); }
+  .btn-primary:hover { opacity:.88; }
+  .phone-ribbon { clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%); }
+  .svc-label-clip { clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%); }
+  .dark-tri { clip-path: polygon(0 0, 100% 0, 0 100%); }
+  .green-accent-tri { clip-path: polygon(0 0, 100% 0, 100% 100%); }
+  .hex-pattern-bg { background-image: repeating-linear-gradient(60deg, transparent 0 40px, rgba(26,65,66,0.04) 40px 41px), repeating-linear-gradient(-60deg, transparent 0 40px, rgba(26,65,66,0.04) 40px 41px); }
+</style>
+</head>
+<body class="bg-white text-dteal">
+
+<!-- NAVBAR -->
+<!-- ══ NAVBAR ══ -->
+<nav class="sticky top-0 z-50 bg-[#fdfdfd] shadow-sm">
+  <div class="max-w-[1440px] mx-auto flex items-center justify-between gap-4 pl-4 md:pl-8 lg:pl-[80px] xl:pl-[135px]">
+    <!-- Exact Figma logo (qt=q_95 1 asset) -->
+    <a href="index.html" class="flex items-center shrink-0 py-2">
+      <img src="images/nav-logo.png" alt="Gutter Clear Solutions LLC" class="h-[70px] md:h-[85px] lg:h-[99px] w-auto" />
+    </a>
+    <ul class="hidden lg:flex items-center gap-[50px] xl:gap-[60px]">
+      <li><a href="index.html"    class="font-exo text-dteal hover:text-glight transition text-[16px] leading-[1.1] whitespace-nowrap">Home</a></li>
+      <li><a href="about.html"    class="font-exo text-dteal hover:text-glight transition text-[16px] leading-[1.1] whitespace-nowrap">About Us</a></li>
+      <li><a href="services.html" class="font-exo text-glight font-semibold text-[16px] leading-[1.1] relative pb-[30px] after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-[48px] after:h-[2px] after:bg-glight whitespace-nowrap">Services</a></li>
+      
+      <li><a href="contact.html"  class="font-exo text-dteal hover:text-glight transition text-[16px] leading-[1.1] whitespace-nowrap">Contact Us</a></li>
+    </ul>
+    <!-- Phone CTA: green rectangle with dashed circle icon overlapping on top -->
+    <div class="hidden md:flex items-center h-[100px] shrink-0 relative pl-[32px]">
+      <!-- Floating white dashed circle - overlaps onto the green rectangle -->
+      <div class="absolute left-0 top-1/2 -translate-y-1/2 z-20 w-[57.5px] h-[57.5px] bg-white rounded-full flex items-center justify-center shadow-sm" style="border: 1.5px dashed #1a4142;">
+        <svg class="w-[26px] h-[26px]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15.05 5A5 5 0 0 1 19 8.95M15.05 1A9 9 0 0 1 23 8.94m-1 7.98v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"
+            stroke="#1a4142" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#1a4142"/>
+        </svg>
+      </div>
+      <!-- Solid green rectangle with text -->
+      <div class="bg-glight h-[100px] pl-[50px] pr-[30px] py-[21px] flex items-center">
+        <div class="flex flex-col gap-[6px] items-end justify-center w-full text-right">
+          <p class="font-exo font-semibold text-[11px] leading-[1.4] text-dteal whitespace-nowrap">CALL NOW FOR FREE QUOTES!</p>
+          <p class="font-exo font-bold text-[20px] lg:text-[22px] leading-[1.1] text-dteal whitespace-nowrap">(470) 450-8128</p>
+        </div>
+      </div>
+    </div>
+    <button id="navToggle" class="lg:hidden p-3 mr-2" aria-label="Menu"><svg class="w-7 h-7 text-dteal" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+  <div id="mobileNav" class="lg:hidden hidden bg-white border-t"><ul class="flex flex-col p-4 gap-4">
+    <li><a href="index.html" class="font-exo text-dteal">Home</a></li>
+    <li><a href="about.html" class="font-exo text-dteal">About Us</a></li>
+    <li><a href="services.html" class="font-exo text-glight font-semibold">Services</a></li>
+
+    <li><a href="contact.html" class="font-exo text-dteal">Contact Us</a></li>
+    <li class="pt-2 border-t"><a href="tel:4704508128" class="font-exo font-bold text-dteal text-lg">📞 (470) 450-8128</a></li>
+  </ul></div>
+</nav>
+<!-- PAGE HERO -->
+<section class="relative bg-white overflow-hidden min-h-[385px] flex items-center">
+  <!-- Layered bg: hex pattern left + dark teal angled shape right -->
+  <img src="images/hero-bg-pattern.png" alt="" class="absolute top-0 left-0 w-[65%] h-full object-cover opacity-25 pointer-events-none hidden md:block" />
+  <div class="absolute top-0 right-0 h-full w-[55%] bg-dteal pointer-events-none hidden md:block" style="clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%);"></div>
+  <img src="images/hero-bg-right-overlay.png" alt="" class="absolute top-0 right-0 h-full w-[55%] object-cover opacity-30 pointer-events-none hidden md:block" style="clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%);" />
+  <div class="relative max-w-[1280px] w-full mx-auto px-4 md:px-8 lg:px-[135px] py-16 md:py-[120px]">
+    <h1 class="font-ubuntu font-bold text-[42px] md:text-5xl lg:text-[66px] leading-[1.1] text-black capitalize">Our <span class="text-gdark">Services</span></h1>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="py-12 md:py-16 px-4 md:px-8 text-center">
+  <p class="font-poppins text-[18px] md:text-[20px] leading-[36px] text-theading max-w-[800px] mx-auto capitalize">Lorem ipsum dolor sit amet consectetur. Et est phasellus enim<br class="hidden md:block" /> consectetur semper ac sodales. Sit morbi scelerisque ornare elit in vitae.</p>
+</section>
+
+<!-- SERVICES GRID — 3x3 with Figma assets and angled labels -->
+<section class="pb-[60px] md:pb-[80px] px-4 md:px-8 lg:px-[135px]">
+  <div class="max-w-[1170px] mx-auto">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[30px]">
+
+      <a href="service-roofing.html" class="block group">
+        <div class="relative overflow-hidden">
+          <img src="images/svc-1-roofing.png" class="w-full h-[280px] md:h-[294px] object-cover group-hover:scale-105 transition-transform duration-500" alt="Roofing" />
+        </div>
+        <div class="relative h-[82px] bg-dteal/90 flex items-center px-[25px] svc-label-clip">
+          <span class="font-ubuntu font-bold text-[18px] md:text-[20px] text-white uppercase leading-[1.2]">Roofing And Repairing Service</span>
+        </div>
+      </a>
+
+      <a href="service-roofing.html" class="block group">
+        <div class="relative overflow-hidden">
+          <img src="images/svc-2-cleaning.png" class="w-full h-[280px] md:h-[294px] object-cover group-hover:scale-105 transition-transform duration-500" alt="Gutter Cleaning" />
+        </div>
+        <div class="relative h-[82px] bg-dteal/90 flex items-center px-[25px] svc-label-clip">
+          <span class="font-ubuntu font-bold text-[18px] md:text-[20px] text-white uppercase leading-[1.2]">Gutter Cleaning Homes</span>
+        </div>
+      </a>
+
+      <a href="service-roofing.html" class="block group">
+        <div class="relative overflow-hidden">
+          <img src="images/svc-3-downpipe.png" class="w-full h-[280px] md:h-[294px] object-cover group-hover:scale-105 transition-transform duration-500" alt="Downpipe Repair" />
+        </div>
+        <div class="relative h-[82px] bg-dteal/90 flex items-center px-[25px] svc-label-clip">
+          <span class="font-ubuntu font-bold text-[18px] md:text-[20px] text-white uppercase leading-[1.2]">Downpipe Repair &amp; Unclogging</span>
+        </div>
+      </a>
+
+      <a href="service-roofing.html" class="block group">
+        <div class="relative overflow-hidden">
+          <img src="images/svc-4-inspection.png" class="w-full h-[280px] md:h-[294px] object-cover group-hover:scale-105 transition-transform duration-500" alt="Roof Inspections" />
+        </div>
+        <div class="relative h-[82px] bg-dteal/90 flex items-center px-[25px] svc-label-clip">
+          <span class="font-ubuntu font-bold text-[18px] md:text-[20px] text-white uppercase leading-[1.2]">Roof &amp; Gutter Checks / Inspections</span>
+        </div>
+      </a>
+
+      <a href="service-roofing.html" class="block group">
+        <div class="relative overflow-hidden">
+          <img src="images/svc-2-cleaning.png" class="w-full h-[280px] md:h-[294px] object-cover group-hover:scale-105 transition-transform duration-500" alt="Gutter Installation" />
+        </div>
+        <div class="relative h-[82px] bg-dteal/90 flex items-center px-[25px] svc-label-clip">
+          <span class="font-ubuntu font-bold text-[18px] md:text-[20px] text-white uppercase leading-[1.2]">Gutter Installation</span>
+        </div>
+      </a>
+
+      <a href="service-roofing.html" class="block group">
+        <div class="relative overflow-hidden">
+          <img src="images/svc-4-inspection.png" class="w-full h-[280px] md:h-[294px] object-cover group-hover:scale-105 transition-transform duration-500" alt="Gutter Replacement" />
+        </div>
+        <div class="relative h-[82px] bg-dteal/90 flex items-center px-[25px] svc-label-clip">
+          <span class="font-ubuntu font-bold text-[18px] md:text-[20px] text-white uppercase leading-[1.2]">Gutter Replacement</span>
+        </div>
+      </a>
+
+      <a href="service-roofing.html" class="block group">
+        <div class="relative overflow-hidden">
+          <img src="images/svc-1-roofing.png" class="w-full h-[280px] md:h-[294px] object-cover group-hover:scale-105 transition-transform duration-500" alt="Roof Leak Repair" />
+        </div>
+        <div class="relative h-[82px] bg-dteal/90 flex items-center px-[25px] svc-label-clip">
+          <span class="font-ubuntu font-bold text-[18px] md:text-[20px] text-white uppercase leading-[1.2]">Roof Leak Repair</span>
+        </div>
+      </a>
+
+      <a href="service-roofing.html" class="block group">
+        <div class="relative overflow-hidden">
+          <img src="images/svc-2-cleaning.png" class="w-full h-[280px] md:h-[294px] object-cover group-hover:scale-105 transition-transform duration-500" alt="Gutter Cleaning" />
+        </div>
+        <div class="relative h-[82px] bg-dteal/90 flex items-center px-[25px] svc-label-clip">
+          <span class="font-ubuntu font-bold text-[18px] md:text-[20px] text-white uppercase leading-[1.2]">Gutter Cleaning Homes</span>
+        </div>
+      </a>
+
+      <a href="service-roofing.html" class="block group">
+        <div class="relative overflow-hidden">
+          <img src="images/svc-3-downpipe.png" class="w-full h-[280px] md:h-[294px] object-cover group-hover:scale-105 transition-transform duration-500" alt="Gutter Cleaning" />
+        </div>
+        <div class="relative h-[82px] bg-dteal/90 flex items-center px-[25px] svc-label-clip">
+          <span class="font-ubuntu font-bold text-[18px] md:text-[20px] text-white uppercase leading-[1.2]">Gutter Cleaning Homes</span>
+        </div>
+      </a>
+    </div>
+    <div class="text-center mt-[45px]">
+      <a href="contact.html" class="btn-primary inline-flex items-center justify-center font-exo font-bold h-[52px] px-[25px] rounded-[5px] text-[16px] capitalize">Schedule Your Cleaning Today</a>
+    </div>
+  </div>
+</section>
+
+<!-- FULL-WIDTH DIVIDER PHOTO (Figma gutter close-up strip) -->
+<div class="w-full h-[280px] md:h-[360px] bg-cover bg-center relative" style="background-image:url('images/svc-3-downpipe.png');"></div>
+
+<!-- ══ GALLERY ══ -->
+<section class="py-12 md:py-20 px-4 md:px-8">
+  <div class="max-w-[1440px] mx-auto">
+    <div class="text-center mb-[45px] max-w-[642px] mx-auto">
+      <h2 class="font-ubuntu font-bold text-[32px] md:text-[40px] lg:text-[45px] leading-[1.1] text-theading mb-[15px] capitalize">View Our Work</h2>
+      <p class="font-poppins text-[16px] leading-[30px] text-tteal capitalize">Quality craftsmanship and attention to detail on every job. Browse our recent gutter, roofing, and siding projects.</p>
+    </div>
+    <!-- 4-column grid with 4px gap between rows, 5px gap between cols -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-[5px] mb-[55px]">
+      <div class="gal-cell group relative cursor-pointer overflow-hidden" data-img="images/gal-1.png">
+        <img src="images/gal-1.png" class="w-full h-[220px] md:h-[300px] lg:h-[340px] object-cover" alt="" />
+        <div class="gal-overlay absolute inset-[15px] bg-glight/90 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <svg viewBox="0 0 24 24" class="w-9 h-9 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </div>
+      </div>
+      <div class="gal-cell group relative cursor-pointer overflow-hidden" data-img="images/gal-2.png">
+        <img src="images/gal-2.png" class="w-full h-[220px] md:h-[300px] lg:h-[340px] object-cover" alt="" />
+        <div class="gal-overlay absolute inset-[15px] bg-glight/90 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <svg viewBox="0 0 24 24" class="w-9 h-9 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </div>
+      </div>
+      <div class="gal-cell group relative cursor-pointer overflow-hidden" data-img="images/gal-3.png">
+        <img src="images/gal-3.png" class="w-full h-[220px] md:h-[300px] lg:h-[340px] object-cover" alt="" />
+        <div class="gal-overlay absolute inset-[15px] bg-glight/90 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <svg viewBox="0 0 24 24" class="w-9 h-9 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </div>
+      </div>
+      <div class="gal-cell group relative cursor-pointer overflow-hidden" data-img="images/gal-4.png">
+        <img src="images/gal-4.png" class="w-full h-[220px] md:h-[300px] lg:h-[340px] object-cover" alt="" />
+        <div class="gal-overlay absolute inset-[15px] bg-glight/90 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <svg viewBox="0 0 24 24" class="w-9 h-9 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </div>
+      </div>
+      <div class="gal-cell group relative cursor-pointer overflow-hidden" data-img="images/gal-5.png">
+        <img src="images/gal-5.png" class="w-full h-[220px] md:h-[300px] lg:h-[340px] object-cover" alt="" />
+        <div class="gal-overlay absolute inset-[15px] bg-glight/90 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <svg viewBox="0 0 24 24" class="w-9 h-9 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </div>
+      </div>
+      <div class="gal-cell group relative cursor-pointer overflow-hidden" data-img="images/gal-6.png">
+        <img src="images/gal-6.png" class="w-full h-[220px] md:h-[300px] lg:h-[340px] object-cover" alt="" />
+        <div class="gal-overlay absolute inset-[15px] bg-glight/90 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <svg viewBox="0 0 24 24" class="w-9 h-9 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </div>
+      </div>
+      <div class="gal-cell group relative cursor-pointer overflow-hidden" data-img="images/gal-7.png">
+        <img src="images/gal-7.png" class="w-full h-[220px] md:h-[300px] lg:h-[340px] object-cover" alt="" />
+        <div class="gal-overlay absolute inset-[15px] bg-glight/90 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <svg viewBox="0 0 24 24" class="w-9 h-9 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </div>
+      </div>
+      <div class="gal-cell group relative cursor-pointer overflow-hidden" data-img="images/gal-5.png">
+        <img src="images/gal-5.png" class="w-full h-[220px] md:h-[300px] lg:h-[340px] object-cover" alt="" />
+        <div class="gal-overlay absolute inset-[15px] bg-glight/90 rounded-lg flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <svg viewBox="0 0 24 24" class="w-9 h-9 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+        </div>
+      </div>
+    </div>
+    <!-- <div class="text-center">
+      <a href="gallery.html" class="btn-primary inline-flex items-center justify-center font-exo font-bold h-[52px] px-[25px] rounded-[5px] text-base capitalize">View All Gallery</a>
+    </div> -->
+  </div>
+</section>
+
+<!-- ══ LIGHTBOX ══ -->
+<div id="lightbox" class="fixed inset-0 z-[100] bg-black/90 hidden items-center justify-center p-4">
+  <button id="lightboxClose" class="absolute top-4 right-4 md:top-8 md:right-8 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg hover:bg-glight transition" aria-label="Close">
+    <svg class="w-6 h-6 text-dteal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <button id="lightboxPrev" class="absolute left-2 md:left-8 top-1/2 -translate-y-1/2 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg hover:bg-glight transition" aria-label="Previous">
+    <svg class="w-6 h-6 text-dteal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+  </button>
+  <button id="lightboxNext" class="absolute right-2 md:right-8 top-1/2 -translate-y-1/2 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg hover:bg-glight transition" aria-label="Next">
+    <svg class="w-6 h-6 text-dteal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+  </button>
+  <img id="lightboxImg" src="" alt="" class="max-w-[90vw] max-h-[85vh] object-contain shadow-2xl" />
+</div>
+
+<!-- ══ CONTACT FORM ══ -->
+<section class="relative bg-gdark overflow-hidden">
+  <!-- Background gutter cleaning image with mix-blend-multiply (Figma exact) -->
+  <img src="images/cta-bg.png" alt=""
+       class="absolute inset-0 w-full h-full object-cover mix-blend-multiply pointer-events-none" />
+  <div class="relative max-w-[1200px] mx-auto px-4 md:px-8 lg:px-[60px] py-12 md:py-20 lg:py-[100px] flex flex-col lg:flex-row gap-10 lg:gap-[100px]">
+    <!-- LEFT: 497px wide per Figma -->
+    <div class="w-full lg:w-[497px] lg:flex-shrink-0 text-white">
+      <p class="font-poppins font-bold text-[18px] leading-[1.5] tracking-[6px] uppercase mb-[20px]">Get Free Quote</p>
+      <h2 class="font-ubuntu font-bold text-[32px] md:text-[40px] lg:text-[45px] leading-[1.1] capitalize mb-[30px]">
+        Contact Us Today<br />For Schedule Your<br />Cleaning Today
+      </h2>
+      <p class="font-poppins text-[18px] md:text-[20px] leading-[34px] max-w-[467px] capitalize">We are the #1 gutter solution in Atlanta, let us show you why! Licensed &amp; insured, veteran owned and operated</p>
+    </div>
+    <!-- RIGHT: 570px per Figma -->
+    <div class="w-full lg:w-[570px] lg:flex-shrink-0">
+      <form onsubmit="event.preventDefault();alert('Thank you! We will be in touch soon.');" class="flex flex-col gap-[35px]">
+        <div class="flex flex-col gap-[30px]">
+          <!-- 2x2 fields grid with 30px gap, 270px each -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-[30px]">
+            <div class="flex flex-col gap-[5px]">
+              <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">First Name</label>
+              <input type="text" placeholder="Enter your first Name" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
+            </div>
+            <div class="flex flex-col gap-[5px]">
+              <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Last Name</label>
+              <input type="text" placeholder="Enter your last Name" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
+            </div>
+            <div class="flex flex-col gap-[5px]">
+              <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Phone Number</label>
+              <input type="tel" placeholder="Enter your Phone Number" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
+            </div>
+            <div class="flex flex-col gap-[5px]">
+              <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Email Address</label>
+              <input type="email" placeholder="Enter your Email" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
+            </div>
+          </div>
+          <div class="flex flex-col gap-[5px]">
+            <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Service</label>
+            <select class="h-[43px] bg-white rounded-[5px] px-[15px] font-poppins text-[13px] text-black capitalize outline-none cursor-pointer">
+              <option>Siding</option><option>Gutter Cleaning</option><option>Roofing</option><option>Gutter Installation</option><option>Gutter Replacement</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-[5px]">
+            <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Project Description *</label>
+            <textarea placeholder="Write a message*" class="h-[110px] bg-white rounded-[5px] p-[15px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none resize-none"></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary inline-flex self-start items-center justify-center font-exo font-bold h-[52px] px-[25px] rounded-[5px] text-[16px] capitalize">Schedule Your Cleaning Today</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER (same as index) -->
+<!-- ══ FOOTER (Figma-exact) ══ -->
+<footer class="bg-dteal text-white relative">
+  <div class="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-[135px] pt-[100px] pb-[30px]">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[300px_auto_1fr_278px] gap-10 lg:gap-[60px] xl:gap-[75px] pb-[40px]">
+      <!-- Column 1: Logo + description + social -->
+      <div>
+        <a href="index.html" class="block mb-4">
+          <img src="images/nav-logo.png" alt="Gutter Clear Solutions LLC" class="h-[99px] w-auto" style="filter: brightness(0) invert(1);" />
+        </a>
+        <p class="font-poppins text-[14px] leading-[26px] text-white mb-[35px]">We stay in constant communication with our customers until the job is done. To get a free quote, or if you have questions or special requests, just drop us a line.</p>
+        <!-- Figma-exact social icons: Facebook, Instagram, Twitter (highlighted green), LinkedIn -->
+        <div class="flex gap-[8px]">
+          <a href="#" aria-label="Facebook" class="w-[40px] h-[40px] rounded-full bg-dteal hover:bg-glight flex items-center justify-center transition">
+            <svg class="w-[16px] h-[16px] fill-white" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="w-[40px] h-[40px] rounded-full bg-dteal hover:bg-glight flex items-center justify-center transition">
+            <svg class="w-[16px] h-[16px] fill-white" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0 3.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.791-4-4s1.791-4 4-4 4 1.791 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="w-[40px] h-[40px] rounded-full bg-dteal hover:bg-glight flex items-center justify-center transition">
+            <svg class="w-[16px] h-[16px] fill-white" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="w-[40px] h-[40px] rounded-full bg-dteal hover:bg-glight flex items-center justify-center transition">
+            <svg class="w-[16px] h-[16px] fill-white" viewBox="0 0 24 24"><path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="w-[88px]">
+        <h4 class="font-ubuntu font-bold text-[16px] text-white mb-[24px]">Quick Links</h4>
+        <div class="w-[23px] h-[2px] bg-glight mb-[25px]"></div>
+        <ul class="font-poppins font-medium text-[14px] text-white leading-[36px]">
+          <li><a href="index.html" class="hover:text-glight transition">Home</a></li>
+          <li><a href="about.html" class="hover:text-glight transition">About us</a></li>
+          <li><a href="services.html" class="hover:text-glight transition">Services</a></li>
+
+          <li><a href="contact.html" class="hover:text-glight transition">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact Info (dark-teal circle icons with green glyph) -->
+      <div>
+        <h4 class="font-ubuntu font-bold text-[16px] text-white mb-[24px]">Contact Info</h4>
+        <div class="w-[23px] h-[2px] bg-glight mb-[25px]"></div>
+        <div class="flex flex-col gap-[25px]">
+          <!-- Phone -->
+          <div class="flex gap-[15px] items-center">
+            <div class="w-[40px] h-[40px] rounded-full bg-[#12383a] flex items-center justify-center shrink-0">
+              <svg class="w-[16px] h-[16px] fill-glight" viewBox="0 0 24 24"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57-.35-.11-.74-.03-1.02.24l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.58l2.2-2.21c.28-.27.36-.66.25-1.01C8.7 6.45 8.5 5.25 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/></svg>
+            </div>
+            <div>
+              <div class="font-poppins text-[12px] tracking-[2.4px] text-glight leading-[16px]">PHONE</div>
+              <div class="font-poppins font-semibold text-[14px] tracking-[0.7px] text-white leading-[18px] mt-[6px]">(470) 450-8128</div>
+            </div>
+          </div>
+          <!-- Email -->
+          <div class="flex gap-[15px] items-center">
+            <div class="w-[40px] h-[40px] rounded-full bg-[#12383a] flex items-center justify-center shrink-0">
+              <svg class="w-[16px] h-[16px] fill-glight" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div class="min-w-0">
+              <div class="font-poppins text-[12px] tracking-[2.4px] text-glight uppercase leading-[16px]">Email</div>
+              <div class="font-poppins font-semibold text-[14px] text-white leading-[18px] mt-[6px] break-all">ben@gutterclearsolutions.com</div>
+            </div>
+          </div>
+          <!-- Address -->
+          <div class="flex gap-[15px] items-start">
+            <div class="w-[40px] h-[40px] rounded-full bg-[#12383a] flex items-center justify-center shrink-0">
+              <svg class="w-[15px] h-[15px] fill-glight" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div>
+              <div class="font-poppins text-[12px] tracking-[2.4px] text-glight uppercase leading-[16px]">Address</div>
+              <div class="font-poppins font-semibold text-[14px] text-white leading-[19px] mt-[6px]">415 Peachtree Parkway suite 250, Cumming GA 30041</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 4: Subscribe Newsletter -->
+      <div class="w-full max-w-[278px]">
+        <h4 class="font-inter font-bold text-[16px] text-white mb-[23px]">Subscribe Newsletter</h4>
+        <div class="w-[23px] h-[2px] bg-glight mb-[23px]"></div>
+        <p class="font-poppins text-[14px] leading-[26px] text-white mb-[20px]">Get 10% off your future services when you book a yearly service agreement.</p>
+        <input type="email" placeholder="Enter your email address" class="block w-[247px] h-[46px] bg-white px-[13px] font-poppins font-light text-[12px] text-black placeholder:text-black/60 placeholder:capitalize outline-none mb-[18px]" />
+        <button class="btn-primary inline-flex items-center justify-center font-exo font-bold h-[46px] px-[25px] rounded-[5px] text-[16px] capitalize">Sign Up</button>
+      </div>
+    </div>
+
+    <!-- Horizontal divider line -->
+    <div class="h-[1px] bg-white/15 mb-[22px]"></div>
+
+    <!-- Bottom bar -->
+    <div class="flex flex-col md:flex-row items-center justify-between gap-3 font-poppins text-[16px] leading-[30px] text-white">
+      <p>© Gutter Clear Solutions LLC – 2026. All rights reserved.</p>
+      <p><a href="privacy-policy.html" class="hover:text-glight transition">Privacy Policy</a> &nbsp;|&nbsp; <a href="disclaimer.html" class="hover:text-glight transition">Disclaimer</a></p>
+    </div>
+  </div>
+
+  <!-- Vertical separator line between Column 1 and rest (desktop only) -->
+  <style>
+    @media (min-width: 1024px) {
+      footer .grid { position: relative; }
+      footer .grid::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 320px;
+        width: 1px;
+        bottom: 0;
+        background: rgba(255,255,255,0.15);
+      }
+    }
+  </style>
+</footer>
+
+<script>document.getElementById('navToggle').addEventListener('click', () => { document.getElementById('mobileNav').classList.toggle('hidden'); });
+
+  // Lightbox gallery
+  (function(){
+    const cells = Array.from(document.querySelectorAll('.gal-cell'));
+    const lightbox = document.getElementById('lightbox');
+    const img = document.getElementById('lightboxImg');
+    const close = document.getElementById('lightboxClose');
+    const prev = document.getElementById('lightboxPrev');
+    const next = document.getElementById('lightboxNext');
+    if (!cells.length || !lightbox) return;
+    let current = 0;
+    const images = cells.map(c => c.dataset.img);
+    const show = i => { current = (i + images.length) % images.length; img.src = images[current]; };
+    const open = i => { show(i); lightbox.classList.remove('hidden'); lightbox.classList.add('flex'); document.body.style.overflow = 'hidden'; };
+    const hide = () => { lightbox.classList.add('hidden'); lightbox.classList.remove('flex'); document.body.style.overflow = ''; };
+    cells.forEach((cell, i) => cell.addEventListener('click', () => open(i)));
+    close.addEventListener('click', hide);
+    prev.addEventListener('click', () => show(current - 1));
+    next.addEventListener('click', () => show(current + 1));
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) hide(); });
+    document.addEventListener('keydown', e => {
+      if (lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') hide();
+      if (e.key === 'ArrowLeft') show(current - 1);
+      if (e.key === 'ArrowRight') show(current + 1);
+    });
+  })();</script>
+</body>
+</html>
