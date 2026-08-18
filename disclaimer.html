@@ -98,36 +98,38 @@
     </div>
     <!-- RIGHT: 570px per Figma -->
     <div class="w-full lg:w-[570px] lg:flex-shrink-0">
-      <form onsubmit="event.preventDefault();alert('Thank you! We will be in touch soon.');" class="flex flex-col gap-[35px]">
+      <form class="js-quote-form flex flex-col gap-[35px]">
+        <input type="hidden" name="_subject" value="New quote request — Gutter Clear Solutions" />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
         <div class="flex flex-col gap-[30px]">
           <!-- 2x2 fields grid with 30px gap, 270px each -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-[30px]">
             <div class="flex flex-col gap-[5px]">
               <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">First Name</label>
-              <input type="text" placeholder="Enter your first Name" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
+              <input type="text" name="first_name" required placeholder="Enter your first Name" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
             </div>
             <div class="flex flex-col gap-[5px]">
               <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Last Name</label>
-              <input type="text" placeholder="Enter your last Name" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
+              <input type="text" name="last_name" required placeholder="Enter your last Name" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
             </div>
             <div class="flex flex-col gap-[5px]">
               <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Phone Number</label>
-              <input type="tel" placeholder="Enter your Phone Number" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
+              <input type="tel" name="phone" required placeholder="Enter your Phone Number" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
             </div>
             <div class="flex flex-col gap-[5px]">
               <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Email Address</label>
-              <input type="email" placeholder="Enter your Email" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
+              <input type="email" name="email" required placeholder="Enter your Email" class="h-[43px] bg-white rounded-[5px] px-[16px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none" />
             </div>
           </div>
           <div class="flex flex-col gap-[5px]">
             <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Service</label>
-            <select class="h-[43px] bg-white rounded-[5px] px-[15px] font-poppins text-[13px] text-black capitalize outline-none cursor-pointer">
+            <select name="service" required class="h-[43px] bg-white rounded-[5px] px-[15px] font-poppins text-[13px] text-black capitalize outline-none cursor-pointer">
               <option>Siding</option><option>Gutter Cleaning</option><option>Roofing</option><option>Gutter Installation</option><option>Gutter Replacement</option>
             </select>
           </div>
           <div class="flex flex-col gap-[5px]">
             <label class="font-ubuntu font-light text-[14px] text-white leading-[1.7] capitalize">Project Description *</label>
-            <textarea placeholder="Write a message*" class="h-[110px] bg-white rounded-[5px] p-[15px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none resize-none"></textarea>
+            <textarea name="message" required placeholder="Write a message*" class="h-[110px] bg-white rounded-[5px] p-[15px] font-poppins font-light text-[13px] text-black placeholder:text-[#9f9f9f] placeholder:capitalize outline-none resize-none"></textarea>
           </div>
         </div>
         <button type="submit" class="btn-primary inline-flex self-start items-center justify-center font-exo font-bold h-[52px] px-[25px] rounded-[5px] text-[16px] capitalize">Schedule Your Cleaning Today</button>
@@ -220,8 +222,12 @@
         <h4 class="font-inter font-bold text-[16px] text-white mb-[23px]">Subscribe Newsletter</h4>
         <div class="w-[23px] h-[2px] bg-glight mb-[23px]"></div>
         <p class="font-poppins text-[14px] leading-[26px] text-white mb-[20px]">Get 10% off your future services when you book a yearly service agreement.</p>
-        <input type="email" placeholder="Enter your email address" class="block w-[247px] h-[46px] bg-white px-[13px] font-poppins font-light text-[12px] text-black placeholder:text-black/60 placeholder:capitalize outline-none mb-[18px]" />
-        <button class="btn-primary inline-flex items-center justify-center font-exo font-bold h-[46px] px-[25px] rounded-[5px] text-[16px] capitalize">Sign Up</button>
+        <form class="js-newsletter-form">
+          <input type="hidden" name="_subject" value="Newsletter signup — Gutter Clear Solutions" />
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+          <input type="email" name="email" required placeholder="Enter your email address" class="block w-[247px] h-[46px] bg-white px-[13px] font-poppins font-light text-[12px] text-black placeholder:text-black/60 placeholder:capitalize outline-none mb-[18px]" />
+          <button type="submit" class="btn-primary inline-flex items-center justify-center font-exo font-bold h-[46px] px-[25px] rounded-[5px] text-[16px] capitalize">Sign Up</button>
+        </form>
       </div>
     </div>
 
@@ -280,5 +286,6 @@
       if (e.key === 'ArrowRight') show(current + 1);
     });
   })();</script>
+<script src="js/forms.js"></script>
 </body>
 </html>
