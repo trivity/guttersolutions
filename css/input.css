@@ -1,0 +1,177 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Ubuntu";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/ubuntu-300.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Ubuntu";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/ubuntu-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Ubuntu";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/ubuntu-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Exo 2";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/exo2-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/poppins-300.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/poppins-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/poppins-400-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/poppins-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/poppins-600.woff2") format("woff2");
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: "Poppins", sans-serif;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    background: #74cf4f;
+    color: #1a4142;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.25), inset 1px 1px 1px rgba(255, 255, 255, 0.7);
+  }
+  .btn-primary:hover {
+    opacity: 0.88;
+  }
+  .btn-primary:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+  .skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -40px;
+    z-index: 100;
+    background: #74cf4f;
+    color: #1a4142;
+    padding: 0.5rem 1rem;
+    font-weight: 700;
+    border-radius: 4px;
+  }
+  .skip-link:focus {
+    top: 1rem;
+  }
+  .svc-label-clip {
+    clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
+  }
+  .about-img-clip {
+    clip-path: polygon(12% 0, 100% 0, 88% 100%, 0 100%);
+  }
+  .clip-slant {
+    clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
+  }
+  .dark-tri {
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+  }
+  .green-accent-tri {
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+  }
+  .hero-bg-right-shape,
+  .hero-bg-right-overlay {
+    clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .hex-pattern-bg {
+    background-image:
+      repeating-linear-gradient(60deg, transparent 0 40px, rgba(26, 65, 66, 0.04) 40px 41px),
+      repeating-linear-gradient(-60deg, transparent 0 40px, rgba(26, 65, 66, 0.04) 40px 41px);
+  }
+  .about-green-shape {
+    clip-path: polygon(0 0, 100% 0, 50% 100%, 0 100%);
+  }
+  .faq-item summary {
+    cursor: pointer;
+    list-style: none;
+  }
+  .faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+  .contact-msg-form input,
+  .contact-msg-form textarea,
+  .contact-msg-form select {
+    background-color: #ffffff;
+    color: #1a4142;
+    caret-color: #1a4142;
+  }
+  .contact-msg-form input::placeholder,
+  .contact-msg-form textarea::placeholder {
+    color: #9f9f9f;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-img-clip,
+  .clip-slant {
+    clip-path: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  footer .grid {
+    position: relative;
+  }
+  footer .grid::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 320px;
+    width: 1px;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.15);
+  }
+}

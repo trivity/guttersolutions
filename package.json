@@ -1,0 +1,10 @@
+{
+  "name": "gutter-clear-solutions",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i css/input.css -o css/site.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
